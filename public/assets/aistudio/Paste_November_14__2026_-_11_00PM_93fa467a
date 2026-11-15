@@ -1,0 +1,1016 @@
+# MASTER PROMPT — RECREATE A PREMIUM INTERACTIVE DEVELOPER PORTFOLIO
+
+## 1. ROLE AND OBJECTIVE
+
+Act as a Senior Creative Frontend Engineer, Award-Winning UI/UX Designer, Motion Designer, Product Designer and Full-Stack Developer.
+
+Your task is to recreate the visual experience, layout, section structure, animations, interactions and overall design language of the following reference portfolio:
+
+REFERENCE WEBSITE:
+https://xlrrr8.github.io/Aaryansama/
+
+I want a highly faithful recreation of this portfolio, but completely transformed into my personal developer portfolio.
+
+The final website must contain MY identity, biography, projects, skills, achievements, hobbies, social links and resume.
+
+IMPORTANT:
+- Do not create a generic developer portfolio.
+- Do not simplify the reference into a basic landing page.
+- Do not change the overall visual direction.
+- Do not copy the reference owner's personal information, photographs, projects or descriptions.
+- Reproduce the design language and interaction patterns, using my information and suitable original assets.
+- Inspect the complete reference website before implementation.
+- Inspect every available project link and GitHub repository where possible.
+- Make the website production-quality, responsive and functional.
+
+The result should look like the reference website was originally designed for me.
+
+---
+
+## 2. MY PERSONAL INFORMATION
+
+Full Name: Saikat Mondal
+
+Professional Identity:
+Student Developer | AI Explorer | Web Developer | Technology Enthusiast
+
+Personal positioning:
+
+"I am a student developer interested in software engineering, artificial intelligence and building practical digital products. I enjoy transforming ideas into working applications, experimenting with new technologies, exploring automation and continuously improving my technical abilities.
+
+I am particularly interested in building useful software, experimenting with AI-powered applications and creating digital experiences that combine functionality with thoughtful design."
+
+Location:
+Barasat, Kolkata, West Bengal, India.
+
+Languages I Speak:
+- English
+- Hindi
+- Bengali
+
+My primary interests include software engineering, AI/ML, web development, automation and solving practical problems through technology.
+
+IMPORTANT: Do not exaggerate my professional experience, expertise or technical proficiency. Present me as an ambitious student developer who is actively building projects and developing engineering skills.
+
+---
+
+## 3. DESIGN SYSTEM — FOLLOW THE REFERENCE CLOSELY
+
+Recreate the reference website's premium dark cinematic appearance.
+
+### Color palette
+
+Use the following design tokens:
+
+- Main background: #030305
+- Secondary background: #010102
+- Card background: rgba(10, 10, 14, 0.45)
+- Glass surface: rgba(255, 255, 255, 0.025)
+- Primary electric blue: #0056FF
+- Deep blue: #002B80
+- Violet accent: #4F3BEB
+- Primary text: #F6F5F4
+- Secondary text: rgba(246, 245, 244, 0.70)
+- Muted text: rgba(246, 245, 244, 0.45)
+- Subtle border: rgba(255, 255, 255, 0.06)
+
+Blue and violet must remain the dominant accent colors.
+
+### Typography
+
+Use:
+- Outfit for headings and prominent display text.
+- Inter for body text, navigation and descriptions.
+
+Use large editorial headings, strong typography hierarchy, generous spacing and carefully controlled letter spacing.
+
+### Background and visual effects
+
+Create a layered cinematic background consisting of:
+
+1. Deep charcoal and near-black base.
+2. Slowly floating blurred gradient orbs.
+3. Subtle electric blue and violet ambient lighting.
+4. Faint dotted-grid texture.
+5. Extremely subtle film grain/noise overlay.
+6. Optional low-opacity cinematic background video if a suitable local asset is provided.
+
+Add a few floating decorative mood-board elements around the page edges. These can contain minimal line illustrations, technology-inspired symbols, chess references and abstract geometric artwork.
+
+These elements should have subtle parallax movement and must never obstruct the main content.
+
+### Glassmorphism
+
+Use:
+- Transparent dark surfaces.
+- Subtle white borders.
+- Background blur.
+- Soft shadows.
+- Restrained accent-colored glows.
+- Smooth hover transitions.
+
+Do not overuse glassmorphism. Keep the interface premium and visually balanced.
+
+---
+
+## 4. NAVIGATION
+
+Create a premium fixed navigation bar similar to the reference.
+
+Left:
+SAIKAT.
+
+Center navigation:
+- Home
+- About
+- Projects
+- Interests
+- Contact
+
+Right:
+- Resume button.
+
+Navigation requirements:
+
+- Transparent when initially at the top.
+- Smooth transitions when scrolling.
+- Centered pill-style navigation.
+- Animated active navigation indicator.
+- Hover effects.
+- Smooth scrolling to sections.
+- Mobile hamburger navigation with a full-screen or slide-in drawer.
+- Resume button should open my resume PDF.
+- Add a subtle scroll progress indicator at the top of the screen.
+
+Make all navigation links functional.
+
+---
+
+## 5. HERO SECTION
+
+Recreate the reference's cinematic two-column hero layout.
+
+Left side:
+
+Small introductory text:
+HELLO, WORLD. / I'M
+
+Main heading:
+
+Saikat Mondal
+
+Professional role:
+
+Student Developer · AI Explorer
+
+Use animated rotating words for the following identities:
+
+- Developer
+- Problem Solver
+- AI Explorer
+- Builder
+- Technology Enthusiast
+
+Short introduction:
+
+"I build practical digital products, explore intelligent technologies and turn ideas into working experiences. Interested in software engineering, AI-powered applications and automation."
+
+Two primary buttons:
+
+1. View Resume
+2. Explore Projects
+
+Right side:
+
+Create a large portrait composition.
+
+Use my uploaded profile photograph if I provide one.
+
+If no personal photograph is available, create an elegant abstract visual using my initials SM, subtle blue lighting and geometric elements. Do not use another person's photograph or reuse the reference owner's image.
+
+Add:
+- Soft portrait glow.
+- Subtle decorative circular elements.
+- Minimal role labels.
+- Smooth entrance animation.
+
+Add a minimal scroll-down indicator at the bottom.
+
+### Hero statistics
+
+Display these verified personal indicators:
+
+- 6 Featured Projects
+- 3 Spoken Languages
+- 2 Named Hackathon Events
+- Infinite Curiosity
+
+Do not invent years of experience, client numbers, awards or user statistics.
+
+---
+
+## 6. ABOUT ME SECTION
+
+Recreate the reference's About section with an image on the left and content on the right.
+
+Section heading:
+
+ABOUT ME.
+
+Introductory identity:
+
+Student Developer. Problem Solver. Creator. Technology Enthusiast.
+
+Biography:
+
+"I'm Saikat Mondal, a student developer exploring the intersection of software engineering, artificial intelligence and modern web development.
+
+I enjoy building real-world projects, experimenting with AI-powered tools and developing digital solutions that address practical problems.
+
+My approach combines curiosity, experimentation, continuous learning and practical implementation. Outside technology, I enjoy chess, football, sports, cooking and exploring different areas of knowledge."
+
+### Four expertise highlight cards
+
+Card 1 — SOFTWARE DEVELOPMENT
+
+Building practical software applications and understanding programming fundamentals.
+
+Card 2 — AI & TECHNOLOGY
+
+Exploring AI-powered applications, intelligent tools and emerging technologies.
+
+Card 3 — AUTOMATION
+
+Creating workflows and connecting applications through automation platforms.
+
+Card 4 — PROBLEM SOLVING
+
+Breaking down practical problems and translating ideas into usable solutions.
+
+### Personal quote
+
+Display this as a visually prominent quote:
+
+"Build with curiosity. Think with clarity. Improve through consistency."
+
+### Statistics
+
+Use the statistics from the hero section or another restrained presentation of the same information.
+
+### Languages I Speak
+
+Show three language items:
+
+- English
+- Hindi
+- Bengali
+
+Use minimal visual language indicators. Do not invent fluency certifications or proficiency levels.
+
+---
+
+## 7. SKILLS & TECHNOLOGIES
+
+Section eyebrow:
+
+// MY EXPERTISE
+
+Main heading:
+
+Skills & Technologies
+
+Follow the reference's grid/card-based skill presentation.
+
+Organize the following information into separate categories.
+
+### Programming & Markup
+- Python
+- C
+- HTML
+
+### Web Development
+- JavaScript
+- React
+- Vite
+- Tailwind CSS
+
+JavaScript, React and related frontend technologies should be presented as practical project experience, not as claims of advanced mastery.
+
+### Backend & Services
+- Supabase
+- Node.js
+- Express
+
+### Version Control
+- Git
+- GitHub
+
+### AI & Development Tools
+- Google AI Studio
+- Claude
+- Antigravity
+- Replit
+
+### Automation
+- n8n
+- Zapier
+
+### Design & Prototyping
+- Figma
+
+Use compact technology tags, minimal icons and elegant hover interactions.
+
+IMPORTANT:
+Do not display fabricated proficiency percentages, fake skill bars or exaggerated expert-level ratings.
+
+Make the section visually organized, easy to scan and consistent with the reference design.
+
+---
+
+## 8. FEATURED PROJECTS
+
+This is one of the most important sections.
+
+Section eyebrow:
+
+// SELECTED WORK
+
+Main heading:
+
+Featured Projects
+
+Use the reference's interactive expandable project accordion design.
+
+Each project must have:
+- Project name.
+- Meaningful description.
+- Technology tags.
+- Visually appealing project preview.
+- Live Demo button.
+- GitHub Source Code button wherever the repository is publicly accessible.
+- Smooth accordion expansion.
+- Responsive behavior.
+
+Use actual screenshots from the project repositories when accessible. Otherwise, create original project-specific CSS previews or tasteful abstract mockups.
+
+Do not use unrelated stock photographs.
+
+### PROJECT 01 — NaradX
+
+Category: AI / Civic Technology
+
+Description:
+
+"NaradX is an AI-powered civic intelligence platform designed to connect citizens with municipal authorities. It enables citizens to report civic problems such as potholes, garbage accumulation, waterlogging and streetlight issues through location-aware reporting and photographic evidence.
+
+The platform also provides municipal intelligence dashboards, interactive hotspot maps, civic analytics, anomaly detection and AI-assisted root-cause analysis."
+
+Technologies:
+- React
+- JavaScript
+- Vite
+- Tailwind CSS
+- Supabase
+- Leaflet
+- Recharts
+- Zustand
+- AI integration
+
+Live Demo:
+https://naradx.vercel.app/
+
+GitHub:
+https://github.com/saikatmondalwork-spec/NaradX
+
+### PROJECT 02 — Luma
+
+Category: Privacy-Focused Wellness Application
+
+Description:
+
+"Luma is a private, local-first menstrual cycle and wellness journal designed to help users organize cycle information, daily logs, symptoms, moods and personal insights.
+
+The application includes a cycle calendar, daily check-ins, a personal journal, insights, onboarding and a protected workspace."
+
+Technologies:
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Motion
+- Local-first application architecture
+
+Live Demo:
+https://luma-nine-sage.vercel.app/
+
+GitHub:
+https://github.com/saikatmondalwork-spec/Luma
+
+### PROJECT 03 — BugPilot
+
+Category: AI / Developer Tools
+
+Description:
+
+"BugPilot AI is an AI-powered debugging assistant designed to simplify debugging for developers.
+
+Users can submit code, select a programming language and provide an error message or stack trace. The system generates a structured debugging report containing the root cause, a simple explanation, suggested fixes and corrected code.
+
+It supports Python, JavaScript and C++."
+
+Technologies:
+- React
+- JavaScript
+- Node.js
+- Express
+- Gemini API
+- Tailwind CSS
+- Monaco Editor
+
+Live Demo:
+https://bug-three-opal.vercel.app/
+
+GitHub:
+https://github.com/saikatmondalwork-spec/BugPilot
+
+### PROJECT 04 — Doctor's Website
+
+Category: Web Development / Healthcare
+
+Description:
+
+"A modern responsive healthcare website concept featuring a professional physician landing page, doctor introduction, service information, specialization sections, testimonials and appointment/contact interfaces."
+
+Technologies:
+- HTML
+- CSS
+- JavaScript
+- Responsive Web Design
+
+Live Demo:
+https://doctor-s-website-pi.vercel.app/
+
+GitHub:
+https://github.com/saikatmondalwork-spec/Doctor-s-Website
+
+IMPORTANT: Treat this as a website project/demo. Do not present the fictional doctor or any example medical statistics as my client, employer or personal achievement.
+
+### PROJECT 05 — Disha Di's Portfolio
+
+Category: Creative Web Development
+
+Description:
+
+"A custom web experience created as a portfolio-related project, demonstrating creative interface development and visual presentation."
+
+Live Demo:
+https://disha-di-s-portfolio.vercel.app/
+
+Important:
+Inspect the live deployment before writing a more detailed description. Use the supplied project title, but do not invent its owner's professional background or claim features that cannot be verified.
+
+Do not add a GitHub source-code button because the corresponding repository is currently private.
+
+### PROJECT 06 — File Compressor
+
+Category: Utility / Web Application
+
+Description:
+
+"A browser-based file compression tool that allows users to compress photographs and PDF documents towards a specified target output size in KB or MB."
+
+Technologies:
+- React
+- TypeScript
+- Vite
+- PDF.js
+- pdf-lib
+
+Live Demo:
+https://file-compressor-sooty.vercel.app/
+
+GitHub:
+https://github.com/saikatmondalwork-spec/File_compressor-
+
+### Project section design requirements
+
+Use a premium vertical accordion on desktop with visually rich project preview areas.
+
+When a project is active:
+- Expand its content smoothly.
+- Reveal its description.
+- Display technology tags.
+- Show live demo and GitHub actions.
+- Make its preview more prominent.
+
+On mobile, use a clean expandable card layout.
+
+Ensure every project opens the exact supplied URL.
+
+Do not omit any of the six projects.
+
+---
+
+## 9. KEY MILESTONES & ACHIEVEMENTS
+
+Section heading:
+
+Key Milestones & Achievements
+
+Recreate the reference's achievement card grid.
+
+Use an editorial layout with a restrained trophy/achievement visual language.
+
+Include the following:
+
+### 01 — Smart India Hackathon
+
+Include my CycloneX project experience.
+
+Project context:
+
+AI/ML-based identification, classification and prediction of tropical cyclone patterns using multi-source satellite imagery.
+
+Present this as hackathon/project experience. Do not claim a winning position, finalist status or award unless my uploaded resume confirms it.
+
+### 02 — IBM x SkillBuild Hackathon
+
+Event:
+IBM x SkillBuild Hackathon, IIT Kharagpur.
+
+Present this as hackathon participation/experience. Use my resume to identify any additional verified project or role details.
+
+Do not invent rankings or awards.
+
+### 03 — Hack2Skill: AI for Foundational Learning
+
+Project:
+Eklavya AI.
+
+Context:
+An AI-powered practical support concept for foundational-learning teachers, focused on providing continuous teaching assistance.
+
+Present this as innovation project experience, not as a competition award.
+
+### 04 — Code for Communities 2
+
+Project:
+NaradX.
+
+Context:
+Development of an AI-powered civic intelligence and public-issue reporting platform.
+
+### 05 — Team Collaboration & Leadership
+
+Include my Team GigaByte experience where supported by my resume.
+
+I have worked in a two-member team and taken the team-lead role.
+
+Use accurate wording and do not invent leadership awards.
+
+IMPORTANT:
+- No fabricated medals.
+- No fake certificates.
+- No false finalist or winner claims.
+- No invented achievement dates.
+- Extract exact dates, event details and certificates from my uploaded resume whenever available.
+- If an outcome is unknown, simply describe the participation or project experience.
+
+---
+
+## 10. BEYOND THE CODE
+
+Section eyebrow:
+
+// LIFE OUTSIDE TECHNOLOGY
+
+Main heading:
+
+Beyond The Code
+
+This section should closely resemble the reference's interactive interests accordion and floating mood-board visual elements.
+
+Include these personal interests:
+
+### 01 — Football
+
+I enjoy football, following the game, understanding tactics and appreciating the discipline, teamwork and mentality behind competitive sports.
+
+### 02 — Cooking
+
+I enjoy exploring food, experimenting with flavours and learning the creative process behind cooking.
+
+### 03 — Gaming
+
+I enjoy gaming, interactive experiences and games that combine creativity, strategy and immersive environments.
+
+### 04 — Literature
+
+I enjoy reading and exploring different perspectives through books, stories and written ideas.
+
+### 05 — Philosophy
+
+I am interested in philosophical ideas, critical thinking, human behaviour and questions about life and perspective.
+
+### 06 — Stand-up Comedy
+
+I appreciate observational humour, storytelling, comic timing and creative expression.
+
+### 07 — Chess
+
+I enjoy chess because it encourages strategic thinking, patience, planning and decision-making.
+
+Design this section using:
+- Expandable interest cards.
+- Subtle floating artwork.
+- Abstract background illustrations.
+- Interactive hover states.
+- Smooth parallax effects.
+- Elegant typography.
+
+Do not make this section look like an ordinary list of hobbies.
+
+---
+
+## 11. GET IN TOUCH
+
+Section eyebrow:
+
+// LET'S CONNECT
+
+Main heading:
+
+Get In Touch
+
+Supporting heading:
+
+Let's start a conversation.
+
+Description:
+
+"I'm always interested in learning, building meaningful projects, exploring new technologies and connecting with people who enjoy creating useful things.
+
+Whether it's a software idea, an AI project, a collaborative opportunity or simply an interesting conversation, feel free to reach out."
+
+### Contact information
+
+Email:
+saikatmondal.work@gmail.com
+
+Location:
+Barasat, Kolkata, West Bengal, India.
+
+GitHub:
+https://github.com/saikatmondalwork-spec
+
+LinkedIn:
+https://www.linkedin.com/in/saikat-mondal-1a713640a/
+
+Instagram:
+https://www.instagram.com/saikatxcore/
+
+Facebook:
+https://www.facebook.com/profile.php?id=100049928273100
+
+X:
+https://x.com/saikatxcore
+
+Google Skills Profile:
+https://www.skills.google/public_profiles/471eef9c-623c-4ccb-bb00-96ae9b93e7ac
+
+### Contact form
+
+Create a functional contact form containing:
+
+- Your Name
+- Your Email
+- Your Message
+- Send Message button
+
+Requirements:
+- Form validation.
+- Clear input focus states.
+- Responsive layout.
+- Loading and success/error feedback.
+- Proper accessibility labels.
+
+Use a working mailto-based submission fallback addressed to saikatmondal.work@gmail.com if no email service is configured.
+
+Never display a fake successful email submission.
+
+### Social links
+
+Create elegant circular social icon links for:
+- GitHub
+- LinkedIn
+- Instagram
+- Facebook
+- X
+- Google Skills
+
+Use appropriate icons and accessible labels.
+
+All external links should open safely in a new tab.
+
+---
+
+## 12. RESUME SECTION AND DOWNLOAD
+
+I will attach my actual resume PDF to this AI Studio project.
+
+You must inspect the uploaded PDF and use it as the source of truth for my:
+
+- Education.
+- Academic details.
+- Technical skills.
+- Certifications.
+- Relevant projects.
+- Hackathon participation.
+- Achievements.
+- Experience, if any.
+
+Do not create fictional resume information.
+
+Resume functionality:
+
+1. Add a Resume link in the navigation.
+2. Add a View Resume action in the hero.
+3. Add a dedicated resume section or visually integrated resume panel.
+4. Add a Download Resume button.
+5. Make the actual uploaded PDF downloadable.
+6. Allow opening the PDF in a new browser tab.
+
+Place the provided PDF in the public assets directory as /resume.pdf when the environment permits.
+
+Do not create a fake resume PDF or use the reference owner's resume.
+
+If the PDF is not accessible to the project environment, leave a clearly marked asset placeholder rather than creating a broken or misleading download link.
+
+---
+
+## 13. ANIMATIONS AND INTERACTIONS
+
+This is a major requirement.
+
+The website must feel alive and premium without becoming distracting.
+
+Implement:
+
+### Navigation
+- Smooth navigation indicator movement.
+- Active-section detection.
+- Scroll-responsive header.
+- Mobile navigation drawer.
+- Resume CTA hover animation.
+
+### Hero
+- Staggered text reveal.
+- Smooth portrait appearance.
+- Animated role rotation.
+- Subtle ambient glow.
+- Animated scroll indicator.
+
+### Background
+- Slow floating gradient orbs.
+- Subtle particles or dots.
+- Fine film grain.
+- Decorative geometric movement.
+
+### About
+- Scroll-triggered entrance.
+- Smooth card hover effects.
+- Animated counters using verified values only.
+
+### Projects
+- Smooth accordion expansion.
+- Project preview transitions.
+- Technology tag hover.
+- Interactive action buttons.
+
+### Interests
+- Scroll-responsive floating elements.
+- Parallax movement.
+- Expandable descriptions.
+
+### Global
+- Smooth scrolling.
+- Scroll progress bar.
+- Subtle button animations.
+- Consistent easing.
+- Appropriate loading states.
+
+Use Framer Motion or Motion and CSS animations where appropriate.
+
+GSAP and ScrollTrigger may be used for advanced parallax effects if dependency installation is reliable.
+
+Respect prefers-reduced-motion. Do not overload mobile devices with excessive effects.
+
+---
+
+## 14. RESPONSIVE DESIGN
+
+Build for:
+
+- Large desktop screens.
+- Standard laptops.
+- Tablets.
+- Smartphones.
+
+Desktop:
+Preserve the reference's generous spacing, centered navigation, two-column hero and editorial layout.
+
+Tablet:
+Adapt grids and reduce excessive spacing while preserving the design language.
+
+Mobile:
+- Functional mobile navigation.
+- Stacked hero layout.
+- Proper portrait scaling.
+- Single-column project accordions.
+- Readable typography.
+- Appropriate touch targets.
+- No horizontal overflow.
+- Optimized background effects.
+- Properly spaced contact form.
+
+Mobile must feel intentionally designed rather than a compressed desktop page.
+
+---
+
+## 15. TECHNICAL IMPLEMENTATION
+
+Preferred implementation:
+
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Lucide React
+- Motion / Framer Motion
+
+Use clean component architecture.
+
+Suggested components:
+
+- Navbar
+- HeroSection
+- AboutSection
+- SkillsSection
+- ProjectsSection
+- ProjectAccordion
+- AchievementsSection
+- InterestsSection
+- ContactSection
+- ResumeSection
+- Footer
+- AmbientBackground
+- ScrollProgress
+- ThemeSwitcher
+
+Keep personal content in a structured data file so that I can easily update projects, skills and links later.
+
+Use reusable components and maintain readable code.
+
+Do not unnecessarily introduce a backend or database.
+
+Keep external API credentials out of client-side code.
+
+---
+
+## 16. FOOTER
+
+Create a premium minimal footer.
+
+Brand:
+SAIKAT MONDAL
+
+Footer description:
+
+"Building ideas into experiences through technology, curiosity and creativity."
+
+Include:
+- Quick navigation.
+- Social links.
+- Resume link.
+- Copyright year dynamically generated.
+- Back to top button.
+
+---
+
+## 17. SEO, ACCESSIBILITY AND PERFORMANCE
+
+Implement:
+
+- Proper page title: Saikat Mondal | Developer Portfolio
+- Relevant meta description.
+- Open Graph metadata.
+- Semantic HTML.
+- Accessible navigation.
+- Keyboard-accessible controls.
+- Descriptive image alt text.
+- Proper color contrast.
+- Optimized images.
+- Lazy loading when appropriate.
+- Efficient animation handling.
+- No console errors.
+- No broken links.
+- No unnecessary dependencies.
+
+---
+
+## 18. STRICT DESIGN AND CONTENT RULES
+
+These instructions are mandatory:
+
+1. Reproduce the reference's overall layout and visual identity very closely.
+2. Preserve the cinematic near-black appearance.
+3. Preserve the centered navigation style.
+4. Preserve the visual hierarchy and section sequence.
+5. Preserve the expandable project and interests presentation.
+6. Preserve the subtle background and parallax effects.
+7. Use my actual information everywhere.
+8. Include all six projects.
+9. Include all supplied live demo URLs.
+10. Include publicly accessible GitHub source links.
+11. Do not expose my private repositories.
+12. Use my actual resume attachment.
+13. Do not invent achievements, degrees, awards, experience or statistics.
+14. Do not reuse the reference owner's portrait, resume or personal information.
+15. Do not remove sections to simplify development.
+16. Do not replace premium animations with generic hover effects.
+17. Make every visible button functional.
+18. Maintain consistent typography, spacing, colors and animation behavior.
+
+---
+
+## 19. IMPLEMENTATION WORKFLOW
+
+Follow this sequence:
+
+PHASE 1 — REFERENCE ANALYSIS
+
+Inspect the reference website and understand its layout, typography, components, colors, section spacing, responsive behavior and animations.
+
+PHASE 2 — CONTENT STRUCTURE
+
+Organize all my supplied personal information, project data, links, achievements, interests and uploaded resume.
+
+PHASE 3 — DESIGN SYSTEM
+
+Establish reusable colors, typography, spacing, glass surfaces, buttons, cards and animation rules.
+
+PHASE 4 — DEVELOPMENT
+
+Build the complete portfolio with reusable React components.
+
+PHASE 5 — INTERACTIONS
+
+Implement the navigation, accordions, animation system, scroll effects, theme switcher, social links, resume downloads and contact form.
+
+PHASE 6 — RESPONSIVENESS
+
+Check desktop, laptop, tablet and mobile layouts.
+
+PHASE 7 — QUALITY ASSURANCE
+
+Check:
+- All six projects.
+- Every live demo URL.
+- Every public GitHub repository link.
+- Every social media link.
+- Resume viewing and download.
+- Contact form behavior.
+- Navigation scrolling.
+- Accordion behavior.
+- Mobile navigation.
+- Animation performance.
+- Browser console errors.
+- Build errors.
+
+PHASE 8 — FINAL REFINEMENT
+
+Compare the completed website against the original reference.
+
+Correct any visual differences in typography, spacing, layout, background, color, component size, hover effects and animation timing.
+
+Do not stop after generating a basic first draft.
+
+---
+
+## 20. FINAL EXPECTATION
+
+I want a complete, premium, visually rich, animated, responsive developer portfolio.
+
+It should preserve the visual sophistication and distinctive experience of:
+
+https://xlrrr8.github.io/Aaryansama/
+
+But every personal detail, every project, every achievement, every hobby, every link and every resume element must represent:
+
+SAIKAT MONDAL
+
+The website should communicate that I am a student developer who actively builds software, explores artificial intelligence, experiments with automation and enjoys solving practical problems.
+
+Prioritize design fidelity, implementation quality, working interactions and accurate personal information.
+
+BUILD THE COMPLETE WEBSITE. DO NOT JUST PROVIDE A PLAN, WIREFRAME OR DESIGN DESCRIPTION.

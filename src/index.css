@@ -1,0 +1,188 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-dark: #030305;
+  --bg-darker: #010102;
+  --bg-card: rgba(10, 10, 14, 0.45);
+  --bg-glass: rgba(255, 255, 255, 0.025);
+
+  --accent-primary: #0056FF;
+  --accent-deep: #002B80;
+  --accent-violet: #4F3BEB;
+  --accent-glow: rgba(0, 86, 255, 0.35);
+  --accent-soft: rgba(0, 86, 255, 0.14);
+  --violet-glow: rgba(79, 59, 235, 0.42);
+
+  --text-primary: #F6F5F4;
+  --text-secondary: rgba(246, 245, 244, 0.70);
+  --text-muted: rgba(246, 245, 244, 0.45);
+  --border-subtle: rgba(255, 255, 255, 0.06);
+
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  --ease-premium: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  overflow-x: clip;
+  scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  background-color: var(--bg-dark);
+  color: var(--text-primary);
+  font-family: var(--font-body);
+  line-height: 1.6;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Dotted Grid & Film Grain Texture */
+.bg-dot-grid {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.08) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+.noise-overlay {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.04'/%3E%3C/svg%3E");
+  opacity: 0.45;
+}
+
+/* Slow Floating Orbs */
+@keyframes floatOrbSlow {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(3vw, -2vh, 0) scale(1.06);
+  }
+  100% {
+    transform: translate3d(-2vw, 3vh, 0) scale(0.96);
+  }
+}
+
+@keyframes floatOrbReverse {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-3vw, 2vh, 0) scale(0.95);
+  }
+  100% {
+    transform: translate3d(2vw, -3vh, 0) scale(1.05);
+  }
+}
+
+.animate-orb-slow {
+  animation: floatOrbSlow 24s ease-in-out infinite alternate;
+}
+
+.animate-orb-reverse {
+  animation: floatOrbReverse 28s ease-in-out infinite alternate;
+}
+
+/* Portrait Glow Pulse */
+@keyframes glowPulse {
+  0% {
+    opacity: 0.72;
+    transform: scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+
+.animate-glow-pulse {
+  animation: glowPulse 6s ease-in-out infinite alternate;
+}
+
+/* Scroll Wheel Indicator */
+@keyframes scrollWheel {
+  0% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+}
+
+.animate-scroll-wheel {
+  animation: scrollWheel 1.6s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Rotating Orbital Ring */
+@keyframes spinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spinSlow 36s linear infinite;
+}
+
+/* Glass Surface Utility */
+.glass-surface {
+  background: var(--bg-card);
+  border: 1px solid var(--border-subtle);
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+}
+
+/* Portrait Soft Fade Mask */
+.portrait-mask {
+  mask-image: radial-gradient(ellipse at 50% 42%, rgba(0, 0, 0, 1) 52%, rgba(0, 0, 0, 0) 92%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 42%, rgba(0, 0, 0, 1) 52%, rgba(0, 0, 0, 0) 92%);
+}
+
+/* Focus Ring */
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-orb-slow,
+  .animate-orb-reverse,
+  .animate-glow-pulse,
+  .animate-scroll-wheel,
+  .animate-spin-slow {
+    animation: none !important;
+  }
+}
