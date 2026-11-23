@@ -2,6 +2,79 @@ import type { ProjectItem } from '../data/portfolioData';
 
 export function ProjectPreviewVisual({ type }: { type: ProjectItem['previewType'] }) {
   switch (type) {
+    case 'daymark':
+      return (
+        <div className="w-full h-full rounded-2xl bg-[#0D0B18] border border-white/[0.1] p-3.5 flex flex-col justify-between overflow-hidden select-none shadow-inner">
+          <div className="flex items-center justify-between border-b border-white/[0.06] pb-2">
+            <div className="flex items-center gap-2">
+              <div className="w-2.5 h-2.5 rounded-sm bg-[#8270E5]" />
+              <span className="text-[11px] font-heading font-bold tracking-wide text-[#F6F5F4]">
+                DayMark · Birthday Companion
+              </span>
+            </div>
+            <span className="text-[10px] font-mono-num text-[#A99BF2]">
+              Push Reminders
+            </span>
+          </div>
+
+          <div className="my-2.5 flex-1 rounded-xl bg-white/[0.025] border border-white/[0.06] p-3 flex flex-col justify-between gap-2">
+            <div className="rounded-lg bg-gradient-to-r from-[#8270E5]/20 via-[#8270E5]/10 to-[#E15A4F]/15 border border-[#8270E5]/30 p-2.5 flex items-center justify-between">
+              <div>
+                <div className="text-[9px] font-mono-num uppercase tracking-wider text-[#C4B8FF]">
+                  Next Celebration
+                </div>
+                <div className="text-xs font-heading font-semibold text-[#F6F5F4] mt-0.5">
+                  Aarav · Turning 24
+                </div>
+              </div>
+              <div className="px-2 py-1 rounded-md bg-[#E15A4F]/20 border border-[#E15A4F]/40 text-[10px] font-mono-num text-[#FCA5A5]">
+                In 3 Days
+              </div>
+            </div>
+
+            <div className="space-y-1.5">
+              {[
+                { initials: 'RM', name: 'Riya · Family', note: 'Gift idea saved', badge: '7d' },
+                { initials: 'KS', name: 'Kabir · Close Friend', note: 'Calendar synced', badge: '14d' },
+              ].map((entry) => (
+                <div
+                  key={entry.name}
+                  className="flex items-center justify-between rounded-lg bg-white/[0.03] border border-white/[0.06] px-2.5 py-1.5"
+                >
+                  <div className="flex items-center gap-2 min-w-0">
+                    <span className="w-5 h-5 rounded-full bg-[#8270E5]/25 border border-[#8270E5]/45 flex items-center justify-center text-[9px] font-mono-num text-[#DDD6FE] shrink-0">
+                      {entry.initials}
+                    </span>
+                    <div className="min-w-0">
+                      <div className="text-[10.5px] font-medium text-[#F6F5F4]/85 truncate">
+                        {entry.name}
+                      </div>
+                      <div className="text-[9px] text-[#F6F5F4]/45 truncate">
+                        {entry.note}
+                      </div>
+                    </div>
+                  </div>
+                  <span className="text-[10px] font-mono-num text-[#A99BF2] shrink-0">
+                    {entry.badge}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="grid grid-cols-3 gap-2">
+            {['Timeline', 'Gift Notes', 'FCM Push'].map((item) => (
+              <div
+                key={item}
+                className="rounded-lg bg-white/[0.03] border border-white/[0.06] px-2 py-1.5 text-[10px] text-center text-[#F6F5F4]/65"
+              >
+                {item}
+              </div>
+            ))}
+          </div>
+        </div>
+      );
+
     case 'naradx':
       return (
         <div className="w-full h-full rounded-2xl bg-[#070B14] border border-white/[0.1] p-3.5 flex flex-col justify-between overflow-hidden select-none shadow-inner">

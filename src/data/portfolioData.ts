@@ -8,7 +8,7 @@ export interface ProjectItem {
   liveUrl: string;
   githubUrl?: string;
   accentTint: string;
-  previewType: 'naradx' | 'luma' | 'bugpilot' | 'doctor' | 'disha' | 'compressor';
+  previewType: 'daymark' | 'naradx' | 'luma' | 'bugpilot' | 'doctor' | 'disha' | 'compressor';
 }
 
 export interface SkillCategory {
@@ -81,7 +81,7 @@ export const PERSONAL_INFO = {
 };
 
 export const HERO_STATS = [
-  { value: 6, suffix: '', label: 'Featured Projects', isNumeric: true },
+  { value: 7, suffix: '', label: 'Featured Projects', isNumeric: true },
   { value: 3, suffix: '', label: 'Spoken Languages', isNumeric: true },
   { value: 2, suffix: '', label: 'Named Hackathon Events', isNumeric: true },
   { value: '∞', suffix: '', label: 'Infinite Curiosity', isNumeric: false },
@@ -166,8 +166,30 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
 
 export const FEATURED_PROJECTS: ProjectItem[] = [
   {
-    id: 'naradx',
+    id: 'daymark',
     index: '01',
+    title: 'DayMark',
+    category: 'Full-Stack / Personal Productivity',
+    description:
+      'DayMark is a personal birthday companion designed to help you remember, celebrate, and stay close to the people who matter most. It features upcoming countdowns, an interactive birthday timeline and calendar, relationship groups, personal notes and gift ideas, quick search, and timezone-aware web push reminders powered by Supabase and Firebase Cloud Messaging.',
+    technologies: [
+      'React',
+      'TypeScript',
+      'Vite',
+      'Tailwind CSS',
+      'Supabase',
+      'Express',
+      'Firebase Cloud Messaging',
+      'Motion',
+    ],
+    liveUrl: 'https://daymark-iota-six.vercel.app/app',
+    githubUrl: 'https://github.com/saikatmondalwork-spec/DayMark',
+    accentTint: 'rgba(130, 112, 229, 0.18)',
+    previewType: 'daymark',
+  },
+  {
+    id: 'naradx',
+    index: '02',
     title: 'NaradX',
     category: 'AI / Civic Technology',
     description:
@@ -190,7 +212,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
   },
   {
     id: 'luma',
-    index: '02',
+    index: '03',
     title: 'Luma',
     category: 'Privacy-Focused Wellness Application',
     description:
@@ -210,7 +232,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
   },
   {
     id: 'bugpilot',
-    index: '03',
+    index: '04',
     title: 'BugPilot',
     category: 'AI / Developer Tools',
     description:
@@ -231,7 +253,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
   },
   {
     id: 'doctors-website',
-    index: '04',
+    index: '05',
     title: "Doctor's Website",
     category: 'Web Development / Healthcare Concept',
     description:
@@ -244,7 +266,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
   },
   {
     id: 'disha-di-portfolio',
-    index: '05',
+    index: '06',
     title: "Disha Di's Portfolio",
     category: 'Creative Web Development',
     description:
@@ -256,7 +278,7 @@ export const FEATURED_PROJECTS: ProjectItem[] = [
   },
   {
     id: 'file-compressor',
-    index: '06',
+    index: '07',
     title: 'File Compressor',
     category: 'Utility / Web Application',
     description:

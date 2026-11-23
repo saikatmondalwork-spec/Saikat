@@ -10,6 +10,7 @@ import {
   Stethoscope,
   Music,
   FileArchive,
+  Cake,
 } from 'lucide-react';
 import type { ProjectItem } from '../data/portfolioData';
 import { ProjectPreviewVisual } from './ProjectPreviewVisual';
@@ -20,6 +21,8 @@ function ProjectIcon({ type }: { type: ProjectItem['previewType'] }) {
     style: { color: 'var(--accent-primary)' },
   };
   switch (type) {
+    case 'daymark':
+      return <Cake {...props} />;
     case 'naradx':
       return <Map {...props} />;
     case 'luma':
@@ -41,7 +44,7 @@ export function ProjectAccordion({ projects }: { projects: ProjectItem[] }) {
   return (
     <>
       {/* Desktop Horizontal Expanding Accordion */}
-      <div className="hidden lg:flex w-full h-[500px] gap-4 items-stretch">
+      <div className="hidden lg:flex w-full h-[500px] gap-3 xl:gap-3.5 items-stretch">
         {projects.map((project, idx) => {
           const isActive = activeIndex === idx;
           return (
@@ -61,7 +64,7 @@ export function ProjectAccordion({ projects }: { projects: ProjectItem[] }) {
                 }
               }}
               style={{
-                flex: isActive ? 4.2 : 0.65,
+                flex: isActive ? 4.6 : 0.6,
                 transition:
                   'flex 520ms cubic-bezier(0.16, 1, 0.3, 1), border-color 300ms ease, background 300ms ease, box-shadow 350ms ease',
                 background: isActive
